@@ -4,7 +4,7 @@
 
 A digital field journal: notes on APIs, gateways, security and debugging, written in plain words as I learn.
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/SunnyJayaRaju/Curious-Explorer"><img alt="Status: Active Learning" src="https://img.shields.io/badge/Status-Active_Learning-success?style=flat-square&logo=gitbook&logoColor=white" /></a>
   <a href="https://github.com/SunnyJayaRaju"><img alt="Maintainer: MaveRick" src="https://img.shields.io/badge/Maintainer-MaveRick-orange?style=flat-square" /></a>
 </p>
